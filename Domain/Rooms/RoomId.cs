@@ -1,0 +1,16 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Domain.Rooms
+{
+    public record RoomId(Guid Value)
+    {
+        public static RoomId Empty() => new(Guid.Empty);
+        public static RoomId New() => new(Guid.NewGuid());
+        public override string ToString() => Value.ToString();
+
+    }
+}
